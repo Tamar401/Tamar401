@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Tamar Yagelnik 👋
 
-<!--
-**Tamar401/Tamar401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI & Software Engineer** — building LLM-powered applications, autonomous AI agents and data pipelines, with a strong background in embedded and real-time systems.
 
-Here are some ideas to get you started:
+- 🏆 **1st place, hackathon** — GEO Radar, an AI brand-visibility platform
+- 🎓 Software Engineering Diploma (MAHAT), GPA 96, with honors
+- 📜 Microsoft Certified: Fabric Analytics Engineer (DP-700)
+- 📫 t4136401@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**GEO Radar**](https://github.com/Tamar401/Hackathon-Geo-Radar) | Platform that measures brand visibility across ChatGPT, Gemini and Claude, with an LLM-as-a-Judge audit layer and auto-generated SEO/GEO content briefs. 🏆 1st place | Python, Streamlit, LLM APIs |
+| [**Agentic RAG Coding Assistant**](https://github.com/Tamar401/agentic-rag-coding-assistant) | Retrieval-augmented coding assistant built around an AI agent workflow | Python, LLMs, Vector DB |
+| [**MCP Project**](https://github.com/Tamar401/MCP-proj) | Model Context Protocol server/tools for connecting LLMs to external systems | Python, MCP |
+| [**MedTech Tender QA Agent**](https://github.com/Tamar401/medtech-tender-qa-agent) | AI agent that answers questions over medical-tech tender documents | Python, LLMs |
+| [**Hardware Monitoring Dashboard**](https://github.com/Tamar401/Hardware-Monitoring-Dashboard) | Real-time STM32 + FreeRTOS system (distance & temperature sensing, queues, mutexes) streaming to a .NET dashboard | C, FreeRTOS, STM32, .NET |
+| [**Mobile Automation (Appium)**](https://github.com/Tamar401/Mobile-Automation-Appium-Project) | Automated mobile testing framework | Java, Appium |
+
+---
+
+## 🛠️ Tech stack
+
+**AI & Data:** LLMs · Prompt Engineering · OpenAI API · RAG · Vector DBs · Microsoft Fabric · SQL Server · MySQL  
+**Languages:** Python · C · C++ · C# · Java · TypeScript  
+**Embedded:** STM32 · FreeRTOS · SystemVerilog · UVM · Linux  
+**Tools:** Git · Docker · Bash · Postman · Swagger · REST APIs  
+**Concepts:** OOP · Multithreading · IPC · Microservices · Design Patterns
