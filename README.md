@@ -14,11 +14,11 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**GEO Radar**](https://github.com/Tamar401/Hackathon-Geo-Radar) | Platform that measures brand visibility across ChatGPT, Gemini and Claude, with an LLM-as-a-Judge audit layer and auto-generated SEO/GEO content briefs. 🏆 1st place | Python, Streamlit, LLM APIs |
-| [**Agentic RAG Coding Assistant**](https://github.com/Tamar401/agentic-rag-coding-assistant) | Retrieval-augmented coding assistant built around an AI agent workflow | Python, LLMs, Vector DB |
-| [**MCP Project**](https://github.com/Tamar401/MCP-proj) | Model Context Protocol server/tools for connecting LLMs to external systems | Python, MCP |
-| [**MedTech Tender QA Agent**](https://github.com/Tamar401/medtech-tender-qa-agent) | AI agent that answers questions over medical-tech tender documents | Python, LLMs |
+| [**Agentic RAG Coding Assistant**](https://github.com/Tamar401/agentic-rag-coding-assistant) | RAG system built in stages: LlamaIndex MVP, event-driven pipeline with full audit trail, and hybrid semantic + structured retrieval (English & Hebrew), served via a Flask API | Python, LlamaIndex, Pinecone, Cohere, OpenAI, Flask |
+| [**Legal Claim Drafting Agent**](https://github.com/Tamar401/pwc-ai-agent-task) | Deterministic LangGraph state-machine agent that interviews the user and drafts an Israeli small-claims lawsuit, with strict Pydantic schemas, prompt-injection protection, a QA layer and Hebrew PDF export | Python, LangGraph, GPT-4o, Pydantic, Streamlit |
+| [**MCP Project**](https://github.com/Tamar401/MCP-proj) | Model Context Protocol client and host implementation | Python, MCP |
 | [**Hardware Monitoring Dashboard**](https://github.com/Tamar401/Hardware-Monitoring-Dashboard) | Real-time STM32 + FreeRTOS system (distance & temperature sensing, queues, mutexes) streaming to a .NET dashboard | C, FreeRTOS, STM32, .NET |
-| [**Mobile Automation (Appium)**](https://github.com/Tamar401/Mobile-Automation-Appium-Project) | Automated mobile testing framework | Java, Appium |
+| [**Mobile Automation (Appium)**](https://github.com/Tamar401/Mobile-Automation-Appium-Project) | Mobile test automation project | Java, Appium, Maven |
 
 ---
 
