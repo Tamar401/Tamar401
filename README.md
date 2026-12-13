@@ -18,6 +18,7 @@
 | [**Legal Claim Drafting Agent**](https://github.com/Tamar401/legal-claim-drafting-agent) | Deterministic LangGraph state-machine agent that interviews the user and drafts an Israeli small-claims lawsuit, with strict Pydantic schemas, prompt-injection protection, a QA layer and Hebrew PDF export | Python, LangGraph, GPT-4o, Pydantic, Streamlit |
 | [**MCP Project**](https://github.com/Tamar401/MCP-proj) | Model Context Protocol client and host implementation | Python, MCP |
 | [**Hardware Monitoring Dashboard**](https://github.com/Tamar401/Hardware-Monitoring-Dashboard) | Real-time STM32 + FreeRTOS system (distance & temperature sensing, queues, mutexes) streaming to a .NET dashboard | C, FreeRTOS, STM32, .NET |
+| [**UVM Calculator Verification**](https://github.com/Tamar401/uvm-calculator-verification) | UVM 1.2 environment for a 32-bit calculator: input/output monitors, reference-model scoreboard (expected vs. actual), 100% functional coverage and SVA assertions | SystemVerilog, UVM, Synopsys VCS |
 | [**Mobile Automation (Appium)**](https://github.com/Tamar401/Mobile-Automation-Appium-Project) | Mobile test automation project | Java, Appium, Maven |
 
 ---
