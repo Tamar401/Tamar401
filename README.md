@@ -5,7 +5,7 @@
 - 🏆 **1st place, hackathon** — GEO Radar, an AI brand-visibility platform
 - 🎓 Software Engineering Diploma (MAHAT), GPA 96, with honors
 - 📜 Microsoft Certified: Fabric Analytics Engineer (DP-700)
-- 📫 t4136401@gmail.com
+
 
 ---
 
